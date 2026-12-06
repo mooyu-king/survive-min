@@ -1,3 +1,5 @@
-:HL["/_next/static/chunks/02lktdf~f~dtt.css","style"]
-:HL["/_next/static/chunks/01hrgjipca1f-.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"dracula-drop","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"1L2wvZVxN0Fc7ZfKESVpZ"}
+:HL["/_next/static/css/74e66c4107f40b9b.css","style"]
+:HL["/_next/static/css/53ec010fc27e454c.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"dracula-drop","h":96,"c":"$Q2"}]]
+0:{"b":"x5NlU4GR6X_gz6ioGsMG0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
